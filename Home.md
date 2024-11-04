@@ -1,1 +1,1 @@
-Welcome to the Pearl wiki!
+There are a few things you must do to get up and running. Please [acquire a Copernicus ID](https://github.com/Pearl-image-comparer/Pearl/wiki/Acquiring-Copernicus-ID) and [setup caching](https://github.com/Pearl-image-comparer/Pearl/wiki/Setting-up-cache).

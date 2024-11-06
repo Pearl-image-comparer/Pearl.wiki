@@ -11,5 +11,6 @@ erDiagram
         varchar(255) title ""
         text description "N"
         point location ""
+        varchar(255) picture "N"
     }
 ```

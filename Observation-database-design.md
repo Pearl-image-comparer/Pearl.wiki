@@ -1,3 +1,6 @@
+PK = primary key  
+N = nullable
+
 ```mermaid
 ---
 title: Observations

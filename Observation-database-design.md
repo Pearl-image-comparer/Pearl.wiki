@@ -9,8 +9,9 @@ erDiagram
     OBSERVATION {
         int id "PK"
         varchar(255) title ""
-        text description "N"
+        text description ""
         point location ""
         varchar(255) picture "N"
+        timestamp date ""
     }
 ```

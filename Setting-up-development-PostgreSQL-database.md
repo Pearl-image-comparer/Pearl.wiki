@@ -6,3 +6,23 @@ The format is something like this:
 ```env
 POSTGRES_URI="postgres://<username>:<password>@<host>:<port>/<dbname>"
 ```
+
+### Database design
+
+PK = primary key  
+N = nullable
+
+```mermaid
+---
+title: Observations
+---
+erDiagram
+    OBSERVATION {
+        int id "PK"
+        varchar(255) title ""
+        text description ""
+        point location ""
+        varchar(255) picture "N"
+        timestamp date ""
+    }
+```

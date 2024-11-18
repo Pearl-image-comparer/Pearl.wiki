@@ -1,4 +1,4 @@
-1. Browse to [api.laji.fi](https://api.laji.fi/explorer/#/APIUser)
+1. Browse to [api.laji.fi](https://api.laji.fi/explorer/)
 2. Scroll down to APIUser and click on it to show the API Endpoints
 3. Click on the "POST /api-users" endpoint.
 4. Add `{
